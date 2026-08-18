@@ -101,4 +101,5 @@ All routes are prefixed with `/api/auth`.
 - This is a reference implementation aimed at demonstrating the full flow
   end-to-end; for a real product you may also want CSRF tokens on
   cookie-authenticated routes, structured logging, and an audit trail for
-  auth events.
+  auth events
+
