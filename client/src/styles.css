@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1a1a1a;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+  padding: 32px;
+  width: 100%;
+  max-width: 380px;
+}
+
+.auth-card h1 {
+  font-size: 1.4rem;
+  margin: 0 0 20px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-card label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  font-weight: 600;
+  gap: 6px;
+  color: #444;
+}
+
+.auth-card input {
+  font-size: 1rem;
+  padding: 10px 12px;
+  border: 1px solid #d0d3d9;
+  border-radius: 8px;
+  font-weight: 400;
+}
+
+.auth-card input:focus {
+  outline: 2px solid #4f7cff;
+  outline-offset: 1px;
+}
+
+.auth-card button {
+  margin-top: 4px;
+  padding: 10px 12px;
+  background: #4f7cff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-card p {
+  font-size: 0.9rem;
+  margin-top: 14px;
+}
+
+.hint {
+  font-size: 0.78rem !important;
+  color: #777;
+  margin: -6px 0 0 !important;
+}
+
+.error {
+  color: #d0342c;
+  font-size: 0.85rem;
+}
+
+.success {
+  color: #157347;
+  font-size: 0.85rem;
+}
+
+.centered {
+  text-align: center;
+}
